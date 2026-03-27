@@ -22,5 +22,5 @@ This dashboard enables users to easily explore cricket data, identify key patter
 
 ## 📊 Dashboard Preview
 
-![Dashboard 1](dashboard1.png)
-![Dashboard 2](dashboard2.png)
+![Dashboard 1](Dashboard1.png)
+![Dashboard 2](Dashboard2.png)
