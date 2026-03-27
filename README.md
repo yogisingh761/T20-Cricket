@@ -21,6 +21,5 @@ Data Cleaning & Transformation
 This dashboard enables users to easily explore cricket data, identify key patterns, and make data-driven decisions. It also enhanced my skills in data visualization, storytelling, and analytical thinking.
 
 ## 📊 Dashboard Preview
-
-![Dashboard 1](Dashboard1.png)
-![Dashboard 2](Dashboard2.png)
+![T20 Cricket Dashboard Preview](Dashboard1.png)
+![T20 Cricket Dashboard Preview](Dashboard2.png)
